@@ -43,3 +43,6 @@ jupyter nbconvert --to notebook --execute --inplace project.ipynb
 streamlit run app.py
 ```
 Then open the displayed local URL (typically `http://localhost:8501`) in your browser. You can explore the bundled *The Odyssey (2026)* reviews, upload another saved IMDb `.html` or `.csv` file in the sidebar, inspect similar reviews, and test custom review text interactively.
+
+cd /Users/surya/Downloads/human+activity+recognition+using+smartphones
+python3 imdb_extract.py --url "https://www.imdb.com/title/<MOVIE_ID>/reviews/" --show --max-reviews 500 --out movie_reviews.csv
