@@ -10,15 +10,21 @@ An end-to-end university text-mining project built strictly with course-syllabus
 - [app.py](app.py) — Streamlit interactive dashboard (loads saved artifacts from `artifacts/`, never retrains).
 - [reviews.csv](reviews.csv) — Raw dataset of 5,441 IMDb reviews.
 - `artifacts/` — Saved vectorizers, Keras tokenizer, Multinomial NB, Logistic Regression, Keras `.keras` LSTM & LSTM+CNN models, LDA model + vectorizer, `metrics.csv`, `reviews_scored.csv`, and `config.json`.
-- [requirements.txt](requirements.txt) — Python package dependencies.
+- [requirements.txt](requirements.txt) — Dashboard & inference dependencies (uses `tensorflow-cpu` on Linux for fast cloud deploys).
+- [requirements-notebook.txt](requirements-notebook.txt) — Extra dependencies (`gensim`, `seaborn`, `jupyterlab`, `playwright`) for running `project.ipynb` and local IMDb scraping.
 
 ## Setup & Run Instructions
 
 ### 1. Install Dependencies
+For the Streamlit dashboard:
 ```bash
 pip install -r requirements.txt
 ```
-*(Tested on Python 3.13 with TensorFlow 2.22.0 and Gensim 4.4.0. If TensorFlow does not support your Python version on another machine, use a Python 3.11 or 3.12 virtual environment.)*
+If you also want to re-run `project.ipynb` or `imdb_extract.py --url`:
+```bash
+pip install -r requirements.txt -r requirements-notebook.txt
+```
+*(Tested on Python 3.13. Note for **Streamlit Community Cloud**: choose **Python 3.13** or **3.12** under **Advanced settings** when deploying, as TensorFlow does not yet support Python 3.14.)*
 
 ### 2. Download Required NLTK Data
 ```bash

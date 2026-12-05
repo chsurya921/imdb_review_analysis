@@ -1,0 +1,6 @@
+gensim>=4.4.0
+jupyterlab>=4.0.0
+nbconvert>=7.0.0
+nbformat>=5.9.0
+playwright>=1.40.0
+seaborn>=0.13.0
