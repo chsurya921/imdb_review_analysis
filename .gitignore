@@ -1,0 +1,17 @@
+# Local NLTK cache (downloaded via README instructions)
+nltk_data/
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS & temporary scraper debug files
+.DS_Store
+.placeholder
+debug.png
+debug.html
+last_page.html
+reviews_partial.csv

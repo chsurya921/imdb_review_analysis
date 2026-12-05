@@ -1,0 +1,15 @@
+{
+  "best_model": "Logistic Regression",
+  "maxlen": 250,
+  "lda_topic_names": {
+    "0": "Criticism of Dialogue, Pacing & Acting",
+    "1": "Narrative & Character Adaptation",
+    "2": "Mythological Plot (Troy, Gods & Homecoming)",
+    "3": "General Viewer Reactions & Highlights",
+    "4": "Cinematic Spectacle, Direction & Performances"
+  },
+  "train_size": 3646,
+  "test_size": 912,
+  "neutral_size": 787,
+  "total_size": 5441
+}
